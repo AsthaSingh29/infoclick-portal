@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom';
-import { UserButton } from '@clerk/clerk-react';
+import { UserButton } from '@clerk/react';
 import {
   Bookmark,
   CalendarDays,
@@ -18,7 +18,7 @@ import {
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { useAuthInfo } from '../context/AuthContext';
-import { appPath, clerkNeoAppearance } from '../config/clerkConfig';
+import { clerkNeoAppearance } from '../config/clerkConfig';
 import { AboutPrototypeModal } from './AboutPrototypeModal';
 import { ToastContainer } from './ToastContainer';
 import { ConfettiBurst } from './ConfettiBurst';
@@ -185,10 +185,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
             {/* Real Clerk UserButton when Clerk is configured */}
             {isClerkConfigured ? (
               <div className="flex items-center gap-2">
-                <UserButton
-                  afterSignOutUrl={appPath('/login')}
-                  appearance={clerkNeoAppearance}
-                />
+                <UserButton appearance={clerkNeoAppearance} />
               </div>
             ) : (
               /* Preview Profile Dropdown when Clerk key is not configured yet */

@@ -1,5 +1,5 @@
 import React, { createContext, useCallback, useContext, useEffect, useState } from 'react';
-import { useClerk, useUser } from '@clerk/clerk-react';
+import { useClerk, useUser } from '@clerk/react';
 import { appPath, isClerkConfigured } from '../config/clerkConfig';
 
 export interface AuthUser {

@@ -11,7 +11,7 @@ InfoClick is a modern, light-theme, responsive web prototype designed for a **De
 - **React 19** + **TypeScript**
 - **Vite 6**
 - **Tailwind CSS v4** (Bold Neo-Brutalist / Neo-Pop Bento Light Theme)
-- **Clerk Authentication** (`@clerk/clerk-react`) with custom Neo-Brutalist styling
+- **Clerk Authentication** (`@clerk/react` Core 3) with custom Neo-Brutalist styling
 - **React Router v7**
 - **Lucide React** icons
 - **LocalStorage** for prototype notice/bookmark/reminder persistence

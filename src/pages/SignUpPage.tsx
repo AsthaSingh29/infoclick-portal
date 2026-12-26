@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, Navigate, useNavigate } from 'react-router-dom';
-import { SignUp } from '@clerk/clerk-react';
+import { SignUp } from '@clerk/react';
 import { ArrowLeft, ArrowRight, GraduationCap, ShieldCheck, Zap } from 'lucide-react';
 import { appPath, clerkNeoAppearance, isClerkConfigured } from '../config/clerkConfig';
 import { useAuthInfo } from '../context/AuthContext';

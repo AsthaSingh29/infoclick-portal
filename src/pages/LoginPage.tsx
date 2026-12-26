@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, Navigate, useLocation, useNavigate } from 'react-router-dom';
-import { SignIn } from '@clerk/clerk-react';
+import { SignIn } from '@clerk/react';
 import {
   AlertTriangle,
   ArrowRight,
@@ -283,7 +283,7 @@ export const LoginPage: React.FC = () => {
 
       <footer className="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pb-6 flex flex-wrap items-center justify-between gap-2 text-xs font-bold text-slate-600">
         <span>InfoClick • Design Thinking Prototype</span>
-        <span>Protected by Clerk Authentication SDK (`@clerk/clerk-react`)</span>
+        <span>Protected by Clerk Authentication SDK (`@clerk/react`)</span>
       </footer>
     </div>
   );

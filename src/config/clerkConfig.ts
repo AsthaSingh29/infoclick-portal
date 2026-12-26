@@ -1,5 +1,5 @@
 import type { ComponentProps } from 'react';
-import type { ClerkProvider } from '@clerk/clerk-react';
+import type { ClerkProvider } from '@clerk/react';
 
 type ClerkAppearance = ComponentProps<typeof ClerkProvider>['appearance'];
 
@@ -26,11 +26,11 @@ export function appPath(route: string): string {
 export const clerkNeoAppearance: ClerkAppearance = {
   variables: {
     colorPrimary: '#2563EB',
-    colorText: '#0F172A',
-    colorTextSecondary: '#475569',
+    colorForeground: '#0F172A',
+    colorMutedForeground: '#475569',
     colorBackground: '#FFFFFF',
-    colorInputBackground: '#F8FAFC',
-    colorInputText: '#0F172A',
+    colorInput: '#F8FAFC',
+    colorInputForeground: '#0F172A',
     colorDanger: '#F43F5E',
     colorSuccess: '#10B981',
     borderRadius: '0.85rem',
