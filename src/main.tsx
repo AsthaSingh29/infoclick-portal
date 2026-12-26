@@ -4,6 +4,7 @@ import { ClerkProvider } from '@clerk/clerk-react';
 import './index.css';
 import App from './App';
 import {
+  appPath,
   CLERK_PUBLISHABLE_KEY,
   clerkNeoAppearance,
   isClerkConfigured,
@@ -16,7 +17,7 @@ createRoot(rootEl).render(
     {isClerkConfigured ? (
       <ClerkProvider
         publishableKey={CLERK_PUBLISHABLE_KEY}
-        afterSignOutUrl="/login"
+        afterSignOutUrl={appPath('/login')}
         appearance={clerkNeoAppearance}
       >
         <App />

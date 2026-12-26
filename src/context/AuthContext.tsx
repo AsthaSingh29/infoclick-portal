@@ -1,6 +1,6 @@
 import React, { createContext, useCallback, useContext, useEffect, useState } from 'react';
 import { useClerk, useUser } from '@clerk/clerk-react';
-import { isClerkConfigured } from '../config/clerkConfig';
+import { appPath, isClerkConfigured } from '../config/clerkConfig';
 
 export interface AuthUser {
   id: string;
@@ -58,7 +58,7 @@ const ClerkAuthBridge: React.FC<{ children: React.ReactNode }> = ({ children }) 
       : null;
 
   const signOut = useCallback(async () => {
-    await clerkSignOut({ redirectUrl: '/login' });
+    await clerkSignOut({ redirectUrl: appPath('/login') });
   }, [clerkSignOut]);
 
   const previewSignIn = useCallback(() => {

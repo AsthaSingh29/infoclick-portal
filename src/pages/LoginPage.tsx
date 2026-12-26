@@ -12,7 +12,7 @@ import {
   ShieldCheck,
   Zap,
 } from 'lucide-react';
-import { clerkNeoAppearance, isClerkConfigured } from '../config/clerkConfig';
+import { appPath, clerkNeoAppearance, isClerkConfigured } from '../config/clerkConfig';
 import { useAuthInfo } from '../context/AuthContext';
 import { useApp } from '../context/AppContext';
 
@@ -138,9 +138,9 @@ export const LoginPage: React.FC = () => {
             <div className="w-full max-w-[440px]">
               <SignIn
                 routing="path"
-                path="/login"
-                signUpUrl="/signup"
-                forceRedirectUrl="/dashboard"
+                path={appPath('/login')}
+                signUpUrl={appPath('/signup')}
+                forceRedirectUrl={appPath('/dashboard')}
                 appearance={clerkNeoAppearance}
               />
             </div>

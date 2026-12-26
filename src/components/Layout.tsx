@@ -18,7 +18,7 @@ import {
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { useAuthInfo } from '../context/AuthContext';
-import { clerkNeoAppearance } from '../config/clerkConfig';
+import { appPath, clerkNeoAppearance } from '../config/clerkConfig';
 import { AboutPrototypeModal } from './AboutPrototypeModal';
 import { ToastContainer } from './ToastContainer';
 import { ConfettiBurst } from './ConfettiBurst';
@@ -186,7 +186,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
             {isClerkConfigured ? (
               <div className="flex items-center gap-2">
                 <UserButton
-                  afterSignOutUrl="/login"
+                  afterSignOutUrl={appPath('/login')}
                   appearance={clerkNeoAppearance}
                 />
               </div>

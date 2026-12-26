@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Link, Navigate, useNavigate } from 'react-router-dom';
 import { SignUp } from '@clerk/clerk-react';
 import { ArrowLeft, ArrowRight, GraduationCap, ShieldCheck, Zap } from 'lucide-react';
-import { clerkNeoAppearance, isClerkConfigured } from '../config/clerkConfig';
+import { appPath, clerkNeoAppearance, isClerkConfigured } from '../config/clerkConfig';
 import { useAuthInfo } from '../context/AuthContext';
 import { useApp } from '../context/AppContext';
 
@@ -71,9 +71,9 @@ export const SignUpPage: React.FC = () => {
           <div className="w-full max-w-[440px]">
             <SignUp
               routing="path"
-              path="/signup"
-              signInUrl="/login"
-              forceRedirectUrl="/dashboard"
+              path={appPath('/signup')}
+              signInUrl={appPath('/login')}
+              forceRedirectUrl={appPath('/dashboard')}
               appearance={clerkNeoAppearance}
             />
           </div>

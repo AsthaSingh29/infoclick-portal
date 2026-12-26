@@ -11,6 +11,16 @@ export const isClerkConfigured =
   !CLERK_PUBLISHABLE_KEY.includes('your_clerk_publishable_key');
 
 /**
+ * Resolves an app route path with Vite's BASE_URL so Clerk redirects work
+ * both locally ("/login") and on GitHub Pages ("/infoclick-portal/login").
+ */
+export function appPath(route: string): string {
+  const base = (import.meta.env.BASE_URL || '/').replace(/\/+$/, '');
+  const cleanRoute = route.startsWith('/') ? route : `/${route}`;
+  return `${base}${cleanRoute}`;
+}
+
+/**
  * Custom Neo-Brutalist / Neo-Pop appearance matching InfoClick's bold light theme.
  */
 export const clerkNeoAppearance: ClerkAppearance = {
